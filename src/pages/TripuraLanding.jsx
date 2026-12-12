@@ -226,7 +226,7 @@ export default function TripuraLanding() {
           <p className="tripura-booking-price">₹23,999</p>
           <p className="tripura-price-unit">per person</p>
           <p className="tripura-booking-subtitle">
-            6 Days / 5 Nights · Multiple departures till March 2027
+            22nd - 27th January, 2027 | 5 Nights / 6 Days
           </p>
           <div className="tripura-booking-divider" />
           <h2>Trip Details</h2>
@@ -291,7 +291,7 @@ export default function TripuraLanding() {
           <h2>
             Tripura — Royal Heritage & <em>Living Traditions</em>
           </h2>
-          <p className="tripura-date-pill">6 Days / 5 Nights</p>
+          <p className="tripura-date-pill">5 Nights / 6 Days</p>
         </div>
         <div className="tripura-package-cards">
           <article className="tripura-overview-card tripura-overview-story">
@@ -380,7 +380,7 @@ export default function TripuraLanding() {
         <div className="tripura-itinerary-card">
           <header className="tripura-itinerary-card-header">
             <div>
-              <span>6 DAYS / 5 NIGHTS</span>
+              <span>5 Nights / 6 Days</span>
               <h3>Tripura — Royal Heritage & Living Traditions</h3>
             </div>
             <span className="tripura-senior-badge">Curated for All</span>
