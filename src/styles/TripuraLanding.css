@@ -1,0 +1,1051 @@
+.tripura-package-page {
+    --tp-blue:#4aaed9;
+    --tp-blue-dark:#162947;
+    --tp-sky:#edf9ff;
+    --tp-body:#263950;
+    --tp-muted:#70819a;
+    --tp-green:#31ca43;
+    --tp-red:#ff5a63;
+    color:var(--tp-body);
+    background:var(--tp-sky);
+    font-family:inherit;
+    min-height:100vh;
+    padding:44px 3.2% 80px
+}
+.tripura-package-page * {
+    box-sizing:border-box
+}
+.tripura-package-hero {
+    width:100%;
+    max-width:1780px;
+    margin:0 auto 56px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:30px;
+    align-items:stretch
+}
+.tripura-hero-gallery,.tripura-booking-card {
+    min-height:630px;
+    border-radius:30px;
+    overflow:hidden
+}
+.tripura-hero-gallery {
+    position:relative;
+    background:#c9e8fa;
+    color:#fff;
+    isolation:isolate
+}
+.tripura-gallery-image {
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    z-index:-2
+}
+.tripura-gallery-shade {
+    position:absolute;
+    inset:0;
+    background:linear-gradient(180deg,rgba(8,45,86,.18),rgba(10,44,82,.06) 44%,rgba(6,30,58,.73));
+    z-index:-1
+}
+.tripura-gallery-brand {
+    position:absolute;
+    top:28px;
+    left:34px;
+    display:flex;
+    gap:6px;
+    align-items:center;
+    color:#102c5e;
+    font-size:14px;
+    text-shadow:0 1px 4px #fff
+}
+.tripura-gallery-brand b {
+    color:#1489e8;
+    font-size:17px
+}
+.tripura-gallery-title {
+    position:absolute;
+    left:42px;
+    top:112px;
+    text-shadow:0 2px 14px rgba(2,25,55,.2)
+}
+.tripura-gallery-title>span {
+    font-size:11px;
+    font-weight:800;
+    letter-spacing:.2em
+}
+.tripura-gallery-title h1 {
+    font-size:clamp(64px,8vw,114px);
+    line-height:.94;
+    margin:10px 0 6px;
+    font-weight:900;
+    letter-spacing:-.065em
+}
+.tripura-gallery-title p {
+    font-size:18px;
+    font-weight:700;
+    margin:0
+}
+.tripura-gallery-caption {
+    position:absolute;
+    left:36px;
+    bottom:34px;
+    display:grid;
+    gap:5px;
+    z-index:1
+}
+.tripura-gallery-caption span {
+    font-size:16px;
+    font-weight:800
+}
+.tripura-gallery-caption small {
+    font-size:12px;
+    color:rgba(255,255,255,.82)
+}
+.tripura-gallery-arrow {
+    position:absolute;
+    top:49%;
+    z-index:2;
+    width:62px;
+    height:62px;
+    border:0;
+    border-radius:50%;
+    background:#fff;
+    color:#18324a;
+    font-size:39px;
+    line-height:1;
+    cursor:pointer;
+    box-shadow:0 6px 20px #10284320
+}
+.tripura-gallery-prev {
+    left:24px
+}
+.tripura-gallery-next {
+    right:24px
+}
+.tripura-gallery-dots {
+    position:absolute;
+    bottom:12px;
+    left:50%;
+    transform:translateX(-50%);
+    display:flex;
+    gap:10px;
+    z-index:3
+}
+.tripura-gallery-dots button {
+    border:0;
+    width:14px;
+    height:14px;
+    background:#d3e0eb;
+    border-radius:12px;
+    padding:0;
+    cursor:pointer
+}
+.tripura-gallery-dots button.active {
+    width:42px;
+    background:var(--tp-blue)
+}
+.tripura-gallery-includes {
+    position:absolute;
+    right:24px;
+    top:24px;
+    display:grid;
+    gap:8px;
+    width:min(43%,330px);
+    color:#16305a
+}
+.tripura-gallery-includes h2 {
+    font-size:19px;
+    margin:0 0 1px;
+    text-shadow:0 1px 4px #fff
+}
+.tripura-gallery-includes>span {
+    display:block;
+    background:rgba(255,255,255,.92);
+    border:1px solid rgba(255,255,255,.8);
+    border-radius:14px;
+    padding:10px 14px;
+    color:#1784d4;
+    font-size:13px
+}
+.tripura-gallery-includes b {
+    color:#172d52
+}
+.tripura-booking-card {
+    background:#fff;
+    padding:60px 5.2% 38px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+    box-shadow:0 12px 45px rgba(19,62,96,.05)
+}
+.tripura-offer-label {
+    color:var(--tp-green);
+    font-weight:800;
+    font-size:19px
+}
+.tripura-booking-price {
+    font-size:clamp(26px,3vw,40px);
+    font-weight:800;
+    color:var(--tp-blue);
+    margin:22px 0 6px
+}
+.tripura-booking-subtitle {
+    font-size:15px;
+    color:#8a9bb3;
+    margin:0;
+    line-height:1.55
+}
+.tripura-booking-divider {
+    height:1px;
+    width:100%;
+    background:#e7edf4;
+    margin:30px 0 28px
+}
+.tripura-booking-card h2 {
+    font-size:27px;
+    font-weight:500;
+    color:#102544;
+    margin:0 0 22px
+}
+
+
+.tripura-booking-whatsapp {
+    font-size:13px;
+    color:#1680bf;
+    font-weight:700;
+    margin-top:auto
+}
+.tripura-booking-whatsapp span {
+    margin-left:5px
+}
+.tripura-overview {
+    background:#f2faff;
+    padding:24px 4% 62px
+}
+.tripura-overview-title {
+    text-align:center;
+    max-width:1400px;
+    margin:0 auto 44px
+}
+.tripura-section-pill {
+    display:inline-block;
+    padding:13px 25px;
+    border-radius:28px;
+    background:#e0f4fd;
+    color:var(--tp-blue);
+    font-size:18px;
+    font-weight:800
+}
+.tripura-overview-title h2 {
+    font-size:clamp(39px,5vw,76px);
+    line-height:1.12;
+    letter-spacing:-.04em;
+    color:#17243a;
+    margin:26px 0 12px;
+    font-weight:900
+}
+.tripura-overview-title h2 em {
+    font-style:normal;
+    color:#289fce
+}
+.tripura-date-pill {
+    display:inline-block;
+    padding:13px 24px;
+    border-radius:30px;
+    background:#fff2df;
+    color:#df7900;
+    font-size:20px;
+    margin:0;
+    font-weight:600
+}
+.tripura-package-cards {
+    max-width:1700px;
+    margin:0 auto;
+    display:grid;
+    grid-template-columns:1.9fr .94fr .94fr;
+    gap:30px
+}
+.tripura-overview-card {
+    background:#fff;
+    border-radius:38px;
+    padding:42px 34px 32px;
+    box-shadow:0 18px 50px rgba(24,69,102,.045)
+}
+.tripura-overview-card h3 {
+    font-size:clamp(22px,2.2vw,38px);
+    font-weight:900;
+    line-height:1.2;
+    margin:0 0 22px
+}
+.tripura-overview-story h3 {
+    color:var(--tp-blue);
+    max-width:520px
+}
+.tripura-overview-story>p {
+    font-size:18px;
+    line-height:1.75;
+    margin:0 0 30px
+}
+.tripura-comfort-list {
+    display:grid;
+    gap:14px
+}
+.tripura-comfort-list>div {
+    display:flex;
+    align-items:center;
+    gap:18px;
+    padding:18px 20px;
+    border:1px solid #dceefa;
+    background:#f8fcff;
+    border-radius:22px;
+    font-size:17px
+}
+.tripura-comfort-list span {
+    width:44px;
+    height:44px;
+    display:grid;
+    place-items:center;
+    border-radius:50%;
+    background:var(--tp-blue);
+    color:#fff;
+    font-size:22px
+}
+.tripura-includes-card h3 {
+    color:var(--tp-green);
+    font-size:28px
+}
+.tripura-includes-card h3 span {
+    font-size:27px;
+    margin-right:5px
+}
+.tripura-excludes-card h3 {
+    color:var(--tp-red);
+    font-size:28px
+}
+.tripura-excludes-card h3 span {
+    font-size:32px;
+    margin-right:7px;
+    font-weight:400
+}
+.tripura-includes-card ul,.tripura-excludes-card ul {
+    list-style:none;
+    padding:0;
+    margin:0;
+    display:grid;
+    gap:15px
+}
+.tripura-includes-card li {
+    display:grid;
+    grid-template-columns:50px 1fr;
+    align-items:start;
+    gap:14px
+}
+.tripura-list-icon {
+    width:48px;
+    height:48px;
+    border-radius:14px;
+    display:grid;
+    place-items:center;
+    background:#e0f7e5;
+    color:#23b83a;
+    font-size:21px
+}
+.tripura-includes-card li b {
+    display:block;
+    font-size:14px;
+    margin:3px 0 4px
+}
+.tripura-includes-card li small {
+    font-size:11px;
+    line-height:1.5;
+    color:#78889c;
+    display:block
+}
+.tripura-excludes-card li {
+    display:grid;
+    grid-template-columns:48px 1fr;
+    gap:14px;
+    align-items:start
+}
+.tripura-exclusion-icon {
+    width:46px;
+    height:46px;
+    border-radius:14px;
+    display:grid;
+    place-items:center;
+    background:#fff0f1;
+    color:var(--tp-red);
+    font-size:22px
+}
+.tripura-excludes-card li b {
+    font-size:13px;
+    line-height:1.5;
+    margin-top:5px
+}
+.tripura-inclusion-note,.tripura-exclusion-note {
+    font-size:11px;
+    line-height:1.6;
+    color:#72849c;
+    background:#eefaf0;
+    border-radius:16px;
+    padding:15px;
+    margin:20px 0 0
+}
+.tripura-exclusion-note {
+    background:#eefaf0
+}
+.tripura-did-you-know {
+    max-width:1700px;
+    margin:0 auto;
+    background:#def7eb;
+    border:1px solid #c7eedf;
+    border-radius:9px;
+    padding:24px 30px 25px
+}
+.tripura-fact-heading {
+    display:flex;
+    align-items:center;
+    gap:14px
+}
+.tripura-fact-heading>span {
+    font-size:26px;
+    color:#2cab69
+}
+.tripura-fact-heading h2 {
+    font-size:27px;
+    color:#172840;
+    margin:0;
+    font-weight:900
+}
+.tripura-did-you-know ul {
+    margin:12px 0 18px;
+    padding-left:24px;
+    display:grid;
+    gap:5px;
+    font-size:15px;
+    line-height:1.55
+}
+.tripura-did-you-know>p {
+    font-size:15px;
+    margin:0;
+    line-height:1.6
+}
+.tripura-itinerary-section {
+    background:linear-gradient(#f4fbff,#eaf8ff);
+    padding:90px 4% 105px
+}
+.tripura-itinerary-heading {
+    text-align:center;
+    margin:0 auto 40px
+}
+.tripura-itinerary-heading h2 {
+    font-size:clamp(40px,5vw,74px);
+    font-weight:900;
+    letter-spacing:-.04em;
+    color:#17243a;
+    margin:23px 0 10px
+}
+.tripura-itinerary-heading>p {
+    font-size:17px;
+    color:#667c99;
+    margin:0
+}
+.tripura-itinerary-card {
+    max-width:1700px;
+    margin:0 auto;
+    background:#fff;
+    border:1px solid #dce9f3;
+    border-radius:22px;
+    padding:25px 30px 22px;
+    box-shadow:0 16px 40px rgba(26,82,119,.04)
+}
+.tripura-itinerary-card-header {
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    border-bottom:1px solid #e1eaf2;
+    padding-bottom:18px;
+    margin-bottom:17px
+}
+.tripura-itinerary-card-header>div>span {
+    font-size:10px;
+    letter-spacing:.14em;
+    color:#278dc1;
+    font-weight:800
+}
+.tripura-itinerary-card-header h3 {
+    font-size:24px;
+    margin:5px 0;
+    color:#102848
+}
+.tripura-itinerary-card-header p {
+    font-size:13px;
+    color:#687f9c;
+    margin:0
+}
+.tripura-senior-badge {
+    background:#fff4df;
+    color:#bd7414;
+    border-radius:20px;
+    padding:10px 15px;
+    font-size:11px;
+    font-weight:700
+}
+.tripura-day-grid {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:12px
+}
+.tripura-day-card {
+    padding:17px 17px 16px;
+    border:1px solid #dce8f1;
+    border-radius:12px;
+    background:#fbfdff
+}
+.tripura-day-card>span {
+    display:inline-block;
+    padding:5px 9px;
+    border-radius:5px;
+    background:#e6f6fd;
+    color:#2488bb;
+    font-size:9px;
+    letter-spacing:.08em;
+    font-weight:800
+}
+.tripura-day-card h4 {
+    font-size:14px;
+    color:#102748;
+    margin:9px 0 7px
+}
+.tripura-day-card p {
+    font-size:12px;
+    line-height:1.65;
+    color:#667b96;
+    margin:0
+}
+.tripura-itinerary-footnote {
+    text-align:right;
+    font-size:10px;
+    color:#77879b;
+    margin:16px 0 0
+}
+.tripura-why-faq {
+    max-width:1700px;
+    margin:0 auto;
+    padding:55px 2% 75px
+}
+.tripura-why h2 {
+    font-size:24px;
+    font-weight:900;
+    color:#172840;
+    margin:0 0 5px
+}
+.tripura-why>p {
+    font-size:12px;
+    color:#71829b;
+    margin:0 0 22px
+}
+.tripura-why-grid {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:22px 38px
+}
+.tripura-why-grid article {
+    display:flex;
+    gap:12px;
+    align-items:flex-start
+}
+.tripura-why-grid article>span {
+    color:var(--tp-blue);
+    font-size:20px;
+    width:20px;
+    text-align:center
+}
+.tripura-why-grid b {
+    font-size:12px;
+    color:#142842
+}
+.tripura-why-grid p {
+    font-size:11px;
+    color:#697d96;
+    margin:4px 0 0
+}
+.tripura-faq-section {
+    margin-top:68px
+}
+.tripura-faq-title {
+    text-align:center;
+    margin-bottom:23px
+}
+.tripura-faq-title>span {
+    color:#4aabd6;
+    font-size:11px
+}
+.tripura-faq-title h2 {
+    font-size:27px;
+    color:#142944;
+    margin:9px 0 0;
+    font-weight:900
+}
+.tripura-faq-layout {
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:18px;
+    align-items:stretch
+}
+.tripura-faq-list {
+    display:grid;
+    gap:5px
+}
+.tripura-faq-list details {
+    background:#fff;
+    border-radius:9px;
+    box-shadow:0 5px 18px rgba(28,52,73,.075);
+    padding:15px 17px
+}
+.tripura-faq-list summary {
+    font-size:13px;
+    font-weight:700;
+    cursor:pointer;
+    list-style:none;
+    color:#162c49
+}
+.tripura-faq-list summary::-webkit-details-marker {
+    display:none
+}
+.tripura-faq-list summary span {
+    color:#389dce;
+    margin-right:5px
+}
+.tripura-faq-list details[open] summary {
+    color:#329dce
+}
+.tripura-faq-list details p {
+    font-size:12px;
+    color:#283e5a;
+    line-height:1.6;
+    margin:12px 0 2px 22px
+}
+.tripura-faq-help {
+    background:#e5f7ff;
+    padding:26px 24px;
+    box-shadow:0 4px 12px rgba(22,53,74,.12);
+    display:flex;
+    flex-direction:column;
+    justify-content:center
+}
+.tripura-faq-help h3 {
+    font-size:18px;
+    text-align:center;
+    color:#102845;
+    margin:0 0 12px
+}
+.tripura-faq-help p {
+    font-size:12px;
+    line-height:1.65;
+    margin:0 0 18px
+}
+.tripura-faq-help a {
+    display:block;
+    text-align:center;
+    background:var(--tp-blue);
+    color:#fff;
+    border-radius:20px;
+    padding:11px 15px;
+    font-size:12px;
+    font-weight:700
+}
+.tripura-gallery-section {
+    max-width:1700px;
+    margin:0 auto;
+    padding:0 2% 35px
+}
+.tripura-gallery-section h2 {
+    font-size:24px;
+    color:#172840;
+    margin:0 0 14px;
+    font-weight:900
+}
+.tripura-photo-grid {
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:16px
+}
+.tripura-photo-grid img {
+    display:block;
+    width:100%;
+    height:290px;
+    object-fit:cover;
+    border-radius:12px;
+    background:#d9ecf5
+}
+
+@media(max-width:1100px) {
+    .tripura-package-hero {
+        gap:18px
+    }
+    .tripura-hero-gallery,.tripura-booking-card {
+        min-height:570px
+    }
+    .tripura-booking-card {
+        padding-inline:4%
+    }
+    .tripura-package-cards {
+        grid-template-columns:1fr 1fr
+    }
+    .tripura-overview-story {
+        grid-column:1/-1
+    }
+    .tripura-gallery-includes {
+        width:45%
+    }
+}
+@media(max-width:720px) {
+    .tripura-package-page {
+        padding:18px 14px 55px
+    }
+    .tripura-package-hero {
+        grid-template-columns:1fr;
+        gap:15px;
+        margin-bottom:32px
+    }
+    .tripura-hero-gallery {
+        min-height:520px;
+        border-radius:23px
+    }
+    .tripura-booking-card {
+        min-height:auto;
+        padding:32px 22px 28px;
+        border-radius:23px
+    }
+    .tripura-gallery-title {
+        left:24px;
+        top:106px
+    }
+    .tripura-gallery-title h1 {
+        font-size:70px
+    }
+    .tripura-gallery-title p {
+        font-size:14px
+    }
+    .tripura-gallery-brand {
+        left:23px;
+        top:20px
+    }
+    .tripura-gallery-includes {
+        top:auto;
+        right:18px;
+        bottom:83px;
+        width:min(65%,250px);
+        gap:6px
+    }
+    .tripura-gallery-includes h2 {
+        font-size:15px
+    }
+    .tripura-gallery-includes>span {
+        font-size:10px;
+        padding:8px 10px;
+        border-radius:10px
+    }
+    .tripura-gallery-caption {
+        left:22px;
+        bottom:25px
+    }
+    .tripura-gallery-caption span {
+        font-size:13px
+    }
+    .tripura-gallery-caption small {
+        font-size:10px
+    }
+    .tripura-gallery-arrow {
+        width:44px;
+        height:44px;
+        font-size:29px
+    }
+    .tripura-gallery-prev {
+        left:12px
+    }
+    .tripura-gallery-next {
+        right:12px
+    }
+.tripura-callback-form input {
+        height:58px;
+        padding-inline:14px;
+        border-radius:16px;
+        font-size:13px
+    }
+.tripura-booking-card h2 {
+        font-size:22px
+    }
+    .tripura-booking-price {
+        font-size:27px
+    }
+    .tripura-booking-subtitle {
+        font-size:12px
+    }
+    .tripura-overview {
+        padding:24px 0 38px
+    }
+    .tripura-overview-title {
+        padding:0 10px;
+        margin-bottom:27px
+    }
+    .tripura-section-pill {
+        font-size:13px;
+        padding:10px 17px
+    }
+    .tripura-overview-title h2 {
+        font-size:38px;
+        margin:20px 0 12px
+    }
+    .tripura-date-pill {
+        font-size:12px;
+        padding:10px 15px
+    }
+    .tripura-package-cards {
+        grid-template-columns:1fr;
+        gap:13px;
+        padding:0 4%
+    }
+    .tripura-overview-story {
+        grid-column:auto
+    }
+    .tripura-overview-card {
+        padding:28px 22px;
+        border-radius:25px
+    }
+    .tripura-overview-card h3 {
+        font-size:25px
+    }
+    .tripura-overview-story>p {
+        font-size:15px
+    }
+    .tripura-comfort-list>div {
+        padding:12px 14px;
+        font-size:14px
+    }
+    .tripura-includes-card h3,.tripura-excludes-card h3 {
+        font-size:23px
+    }
+    .tripura-includes-card li {
+        grid-template-columns:42px 1fr;
+        gap:10px
+    }
+    .tripura-list-icon,.tripura-exclusion-icon {
+        width:40px;
+        height:40px
+    }
+    .tripura-excludes-card li {
+        grid-template-columns:40px 1fr;
+        gap:10px
+    }
+    .tripura-did-you-know {
+        margin:0 4%;
+        padding:20px 18px
+    }
+    .tripura-did-you-know ul,.tripura-did-you-know>p {
+        font-size:12px
+    }
+    .tripura-fact-heading h2 {
+        font-size:21px
+    }
+    .tripura-itinerary-section {
+        padding:55px 4% 65px
+    }
+    .tripura-itinerary-heading h2 {
+        font-size:38px
+    }
+    .tripura-itinerary-heading>p {
+        font-size:13px
+    }
+    .tripura-itinerary-card {
+        padding:17px;
+        border-radius:16px
+    }
+    .tripura-itinerary-card-header {
+        align-items:flex-start;
+        gap:12px;
+        flex-direction:column
+    }
+    .tripura-itinerary-card-header h3 {
+        font-size:19px
+    }
+    .tripura-day-grid {
+        grid-template-columns:1fr
+    }
+    .tripura-day-card p {
+        font-size:12px
+    }
+    .tripura-itinerary-footnote {
+        text-align:left;
+        line-height:1.5
+    }
+    .tripura-why-faq {
+        padding:40px 3% 45px
+    }
+    .tripura-why h2 {
+        font-size:20px
+    }
+    .tripura-why-grid {
+        grid-template-columns:1fr;
+        gap:15px
+    }
+    .tripura-faq-section {
+        margin-top:46px
+    }
+    .tripura-faq-title h2 {
+        font-size:22px
+    }
+    .tripura-faq-layout {
+        grid-template-columns:1fr
+    }
+    .tripura-faq-help {
+        padding:22px
+    }
+    .tripura-photo-grid {
+        grid-template-columns:1fr;
+        gap:10px
+    }
+    .tripura-photo-grid img {
+        height:230px
+    }
+    .tripura-gallery-section {
+        padding-bottom:28px
+    }
+    .tripura-gallery-section h2 {
+        font-size:20px
+    }
+    
+}
+
+/* Compact Tripura package hero and callback-free price panel */
+.tripura-hero-gallery,
+.tripura-booking-card {
+  min-height: 0;
+}
+.tripura-hero-gallery {
+  height: 520px;
+}
+.tripura-booking-card {
+  min-height: 520px;
+  padding: 54px 5.2% 42px;
+}
+.tripura-price-unit {
+  color: #5d7893;
+  font-size: 16px;
+  margin: 0 0 8px;
+}
+.tripura-booking-summary {
+  color: #6f829a;
+  font-size: 15px;
+  line-height: 1.7;
+  margin: 0 0 24px;
+  max-width: 520px;
+}
+.tripura-booking-whatsapp {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: var(--tp-blue);
+  border-radius: 16px;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 800;
+  margin-top: auto;
+  padding: 16px 24px;
+  text-decoration: none;
+}
+.tripura-booking-whatsapp:hover {
+  background: #319bc9;
+}
+@media (max-width: 1100px) {
+  .tripura-hero-gallery {
+    height: 480px;
+  }
+  .tripura-booking-card {
+    min-height: 480px;
+  }
+}
+@media (max-width: 720px) {
+  .tripura-hero-gallery {
+    height: 360px;
+    min-height: 360px;
+  }
+  .tripura-booking-card {
+    min-height: 0;
+  }
+}
+.tripura-includes-card li b,
+.tripura-excludes-card li b {
+  font-size: 13px;
+  line-height: 1.55;
+}
+.tripura-videos-intro {
+  color: #71829b;
+  font-size: 13px;
+  margin: -4px 0 18px;
+}
+.tripura-video-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+.tripura-video-card {
+  min-width: 0;
+}
+.tripura-video-frame {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 12px;
+  background: #dcecf4;
+}
+.tripura-video-frame iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.tripura-video-placeholder {
+  display: flex;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 18px;
+  color: #34536c;
+  background: linear-gradient(135deg, #e8f6fc, #d4eaf4);
+  text-align: center;
+  font-size: 12px;
+}
+.tripura-video-play {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  flex: 0 0 46px;
+  border-radius: 50%;
+  background: #fff;
+  color: #238fc1;
+  box-shadow: 0 4px 14px #1b5e7a20;
+}
+.tripura-video-placeholder code {
+  font-size: 11px;
+  font-weight: 700;
+}
+.tripura-video-card h3 {
+  margin: 11px 0 0;
+  color: #172840;
+  font-size: 14px;
+}
+@media (max-width: 720px) {
+  .tripura-video-grid {
+    grid-template-columns: 1fr;
+  }
+}

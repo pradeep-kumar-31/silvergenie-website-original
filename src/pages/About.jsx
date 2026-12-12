@@ -122,12 +122,12 @@ function About() {
         <div className="about-container">
           <span className="section-label">ABOUT SILVERGENIE</span>
           <h1>
-            Catering to
-            <span>the clinical & Holistic Well-being of Seniors</span>
+            Redefining Care
+            <span>From Clinical Care to Holistic Care</span>
           </h1>
           <p>
-            Across all generations -young old,old old & the very old & all needs
-            - active,supported & frail
+            Across all generations -young old, old old & the very old & all
+            needs - active, supported & frail
           </p>
         </div>
       </section>
@@ -135,7 +135,7 @@ function About() {
       <section className="about-intro">
         <div className="about-container">
           <span className="section-label">ABOUT SILVERGENIE</span>
-          <h2>A New Era in Elder Care</h2>
+          <h2>Crystallising Senior Care</h2>
           <p>
             The birth of SilverGenie Private Limited, a startup born in
             Agartala, Tripura in North East India was prompted by the founder's

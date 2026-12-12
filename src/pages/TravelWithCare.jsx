@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
 
 import travelHero from "../assets/TravelWithCare/travel-hero.jpeg";
 
@@ -17,6 +18,7 @@ import meghalaya from "../assets/TravelWithCare/meghalaya.jpeg";
 
 import goldenTriangle from "../assets/TravelWithCare/golden-triangle.jpeg";
 import westBengal from "../assets/TravelWithCare/west-bengal.jpeg";
+import tripura from "../assets/TravelWithCare/Tripura.jpg";
 
 import durgaPuja from "../assets/TravelWithCare/durga-puja.jpeg";
 import rannOfKutch from "../assets/TravelWithCare/rann-of-kutch.jpeg";
@@ -74,34 +76,32 @@ function WhatsAppButton({ destination }) {
    SHARED CARD ACTIONS
 ========================================================= */
 
-function TravelCardActions({ destination, exploreText }) {
+function TravelCardActions({ destination, exploreText, detailsPath }) {
   const message = `Hello SilverGenie! I am interested in ${destination}. Please share details and available travel packages.`;
+  const enquiryLink = `https://wa.me/9810534232?text=${encodeURIComponent(message)}`;
+  const linkText = exploreText || "View Details";
 
   return (
     <div className="travel-card-actions">
       <WhatsAppButton destination={destination} />
-
-      {exploreText ? (
+      {detailsPath ? (
+        <Link to={detailsPath} className="travel-explore-btn">
+          {linkText} <span>→</span>
+        </Link>
+      ) : (
         <a
-          href={`https://wa.me/9810534232?text=${encodeURIComponent(message)}`}
+          href={enquiryLink}
           target="_blank"
           rel="noopener noreferrer"
           className="travel-explore-btn"
+          aria-label={`${linkText} for ${destination}`}
         >
-          {exploreText} <span>→</span>
-        </a>
-      ) : (
-        <a
-          href="tel:18002030527"
-          aria-label="Call SilverGenie at 1800 203 0527"
-        >
-          Request Callback →
+          {linkText} <span>→</span>
         </a>
       )}
     </div>
   );
 }
-
 /* =========================================================
    JOURNEY CARD
 ========================================================= */
@@ -116,13 +116,10 @@ function JourneyCard({ journey }) {
 
       <div className="travel-card-body">
         <span className="travel-card-location">{journey.location}</span>
-
         <h3>{journey.title}</h3>
-
         {journey.date && (
           <div className="travel-card-month">{journey.date}</div>
         )}
-
         {journey.durations?.length > 0 && (
           <div className="travel-duration-multiple">
             {journey.durations.map((duration) => (
@@ -130,22 +127,21 @@ function JourneyCard({ journey }) {
             ))}
           </div>
         )}
-
         {journey.price && (
           <div className="travel-card-price">{journey.price}</div>
         )}
-
         <p>{journey.description}</p>
-
         <div className="travel-card-bottom">
           <span>{journey.tag || journey.category}</span>
-          <TravelCardActions destination={journey.title} />
+          <TravelCardActions
+            destination={journey.title}
+            detailsPath={journey.detailsPath}
+          />
         </div>
       </div>
     </article>
   );
 }
-
 /* =========================================================
    FEATURE CARD
 ========================================================= */
@@ -183,7 +179,7 @@ function FeatureCard({ journey }) {
 
         <p>{journey.description}</p>
 
-        <TravelCardActions destination={journey.title} />
+        <TravelCardActions destination={journey.title} detailsPath={journey.detailsPath} />
       </div>
     </article>
   );
@@ -378,6 +374,19 @@ function TravelWithCare() {
         "Discover art, food, festivals and traditions woven into the cultural fabric of Bengal.",
     },
     {
+      title: "Tripura",
+      detailsPath: "/travel-with-care/tripura",
+      image: tripura,
+      location: "INDIA • CULTURE & HERITAGE",
+      category: "Culture",
+      tag: "Culture & Heritage",
+      date: "Multiple departures till March 2027",
+      durations: ["4 Days / 3 Nights"],
+      price: "Price shared after understanding your needs",
+      description:
+        "Discover Tripura's royal heritage, vibrant tribal traditions, ancient temples and the cultural stories of North East India.",
+    },
+    {
       title: "Andaman & Nicobar Islands",
       image: andaman,
       location: "INDIA • ISLAND ESCAPE",
@@ -403,11 +412,37 @@ function TravelWithCare() {
     },
   ];
 
+  const categoryOrder = [
+    "Culture",
+    "Mountains",
+    "Spiritual",
+    "International",
+    "Wellness",
+  ];
+
   const filteredJourneys =
     activeCategory === "All Journeys"
-      ? journeys
-      : journeys.filter((journey) => journey.category === activeCategory);
+      ? [...journeys].sort((a, b) => {
+          const categoryDifference =
+            categoryOrder.indexOf(a.category) -
+            categoryOrder.indexOf(b.category);
 
+          if (categoryDifference !== 0) return categoryDifference;
+          if (a.category === "Culture") {
+            if (a.title === "Tripura") return -1;
+            if (b.title === "Tripura") return 1;
+          }
+          return 0;
+        })
+      : journeys
+          .filter((journey) => journey.category === activeCategory)
+          .sort((a, b) => {
+            if (activeCategory === "Culture") {
+              if (a.title === "Tripura") return -1;
+              if (b.title === "Tripura") return 1;
+            }
+            return 0;
+          });
   /* =======================================================
      UPCOMING EXPERIENCES
   ======================================================= */
@@ -726,9 +761,9 @@ function TravelWithCare() {
         <div className="travel-category-tabs">
           {[
             "All Journeys",
+            "Culture",
             "Mountains",
             "Spiritual",
-            "Culture",
             "International",
             "Wellness",
           ].map((category) => (
@@ -1173,3 +1208,5 @@ function TravelWithCare() {
 }
 
 export default TravelWithCare;
+
+

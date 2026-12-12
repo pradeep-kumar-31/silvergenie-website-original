@@ -67,6 +67,7 @@ import CareManagement from "./pages/CareManagement";
 // OTHER PAGES
 import SubscriptionPlans from "./pages/SubscriptionPlans";
 import TravelWithCare from "./pages/TravelWithCare";
+import TripuraLanding from "./pages/TripuraLanding";
 
 function Home() {
   return (
@@ -494,6 +495,16 @@ function App() {
           }
         />
 
+        {/* TRIPURA CULTURAL JOURNEY */}
+        <Route
+          path="/travel-with-care/tripura"
+          element={
+            <PageLayout>
+              <TripuraLanding />
+            </PageLayout>
+          }
+        />
+
         {/* TRAVEL WITH CARE */}
         <Route
           path="/travel-with-care"
@@ -512,3 +523,5 @@ function App() {
 }
 
 export default App;
+
+
