@@ -92,13 +92,13 @@ function Home() {
   );
 }
 
-function PageLayout({ children }) {
+function PageLayout({ children, hideChatbot = false }) {
   return (
     <>
       <Navbar />
       <main>{children}</main>
       <Footer />
-      <Chatbot />
+      {!hideChatbot && <Chatbot />}
     </>
   );
 }
@@ -499,7 +499,7 @@ function App() {
         <Route
           path="/travel-with-care/tripura"
           element={
-            <PageLayout>
+            <PageLayout hideChatbot>
               <TripuraLanding />
             </PageLayout>
           }

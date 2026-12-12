@@ -294,28 +294,6 @@ export default function TripuraLanding() {
           <p className="tripura-date-pill">5 Nights / 6 Days</p>
         </div>
         <div className="tripura-package-cards">
-          <article className="tripura-overview-card tripura-overview-story">
-            <h3>Designed for All Travellers</h3>
-            <p>
-              A thoughtfully planned journey through Tripura’s temples, royal
-              landmarks and cultural traditions. Travel at a comfortable pace
-              with time to rest, explore and enjoy each place.
-            </p>
-            <div className="tripura-comfort-list">
-              <div>
-                <span>♡</span>
-                <b>Physical comfort</b>
-              </div>
-              <div>
-                <span>♧</span>
-                <b>Thoughtful pacing</b>
-              </div>
-              <div>
-                <span>✧</span>
-                <b>Worry-free planning</b>
-              </div>
-            </div>
-          </article>
           <article className="tripura-overview-card tripura-includes-card">
             <h3>
               <span>✓</span> Tour Includes
