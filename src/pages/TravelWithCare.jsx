@@ -384,7 +384,7 @@ function TravelWithCare() {
       category: "Culture",
       tag: "Culture & Heritage",
       date: "22nd - 27th January, 2027 ",
-      durations: ["5 Nights / 3 Days"],
+      durations: ["5 Nights / 6 Days"],
       price: "Rs. 23,999",
       description:
         "Discover Tripura's royal heritage, vibrant tribal traditions, ancient temples and the cultural stories of North East India.",
