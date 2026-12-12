@@ -1,25 +1,24 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import tripuraHero from "../assets/TravelWithCare/Tripura.jpg";
 import "../styles/TripuraLanding.css";
 
 const imagePath = (name) => `${import.meta.env.BASE_URL}images/tripura/${name}`;
 
 const slides = [
   {
-    src: tripuraHero,
+    src: imagePath("ujjayanta-palace.jpg"),
     alt: "Ujjayanta Palace in Agartala",
     title: "Ujjayanta Palace",
     note: "The royal heart of Agartala",
   },
   {
-    src: imagePath("tripura-sundari-temple.jpg"),
+    src: imagePath("tripura-sundari-temple.jpeg"),
     alt: "Tripura Sundari Temple",
     title: "Tripura Sundari Temple",
     note: "A sacred place shaped by history",
   },
   {
-    src: imagePath("neermahal.jpg"),
+    src: imagePath("neermahal.webp"),
     alt: "Neermahal in Tripura",
     title: "Neermahal",
     note: "A palace on the waters of Rudrasagar",
@@ -31,7 +30,6 @@ const inclusions = [
   "Meal plan: CPAI (room + breakfast).",
   "Assistance at arrival and departure points.",
   "Sightseeing in a private air-conditioned vehicle as per the itinerary.",
-  "Sightseeing as listed in the itinerary.",
 ];
 
 const exclusions = [
@@ -81,16 +79,20 @@ const itinerary = [
 ];
 const tripuraVideos = [
   {
-    title: "Tripura Journey Video 1",
+    title: "Visit Tripura",
     youtubeUrl: "https://youtube.com/shorts/B_0DnxlwKQQ?feature=share",
   },
   {
-    title: "Tripura Journey Video 2",
+    title: "Tripura Testimonial",
     youtubeUrl: "https://youtube.com/shorts/Tle3BQwwAmI?feature=share",
   },
   {
-    title: "Tripura Journey Video 3",
-    youtubeUrl: "https://youtu.be/oohEW7odE6k?si=ywRlvfOxl-pHG3cT",
+    title: "Mizoram Testimonial",
+    youtubeUrl: "https://youtu.be/psXZLAPqVJk?si=s3Isbtss057CWFqg",
+  },
+  {
+    title: "Meghalaya Testimonial",
+    youtubeUrl: "https://youtu.be/XE0SbPakse4?si=MIbk1ao8petCmLbt",
   },
 ];
 
@@ -144,7 +146,7 @@ function TripuraPhoto({ name, alt, className = "" }) {
       loading="lazy"
       onError={(event) => {
         event.currentTarget.onerror = null;
-        event.currentTarget.src = tripuraHero;
+        event.currentTarget.src = imagePath("ujjayanta-palace.jpg");
       }}
     />
   );
@@ -179,7 +181,7 @@ export default function TripuraLanding() {
             alt={slides[activeSlide].alt}
             onError={(event) => {
               event.currentTarget.onerror = null;
-              event.currentTarget.src = tripuraHero;
+              event.currentTarget.src = imagePath("ujjayanta-palace.jpg");
             }}
           />
 
@@ -243,21 +245,57 @@ export default function TripuraLanding() {
         </aside>
       </section>
 
+      <section className="tripura-gallery-section">
+        <h2>Tripura Videos</h2>
+        <p className="tripura-videos-intro">
+          Tripura travel moments and destination highlights.
+        </p>
+        <div className="tripura-video-grid">
+          {tripuraVideos.map((video) => {
+            const videoId = getYouTubeVideoId(video.youtubeUrl);
+            return (
+              <article className="tripura-video-card" key={video.title}>
+                <div className="tripura-video-frame">
+                  {videoId ? (
+                    <iframe
+                      src={`https://www.youtube-nocookie.com/embed/${videoId}`}
+                      title={video.title}
+                      loading="lazy"
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                      referrerPolicy="strict-origin-when-cross-origin"
+                      allowFullScreen
+                    />
+                  ) : (
+                    <div className="tripura-video-placeholder">
+                      <span className="tripura-video-play" aria-hidden="true">
+                        ▶
+                      </span>
+                      <span>
+                        Add YouTube link in <code>tripuraVideos</code>
+                      </span>
+                    </div>
+                  )}
+                </div>
+                <h3>{video.title}</h3>
+              </article>
+            );
+          })}
+        </div>
+      </section>
+
       <section className="tripura-overview">
         <div className="tripura-overview-title">
           <span className="tripura-section-pill">
-            Curated Group Trip for Seniors
+            Curated Group Trip for All
           </span>
           <h2>
             Tripura — Royal Heritage & <em>Living Traditions</em>
           </h2>
-          <p className="tripura-date-pill">
-            6 Days / 5 Nights · Multiple departures till March 2027
-          </p>
+          <p className="tripura-date-pill">6 Days / 5 Nights</p>
         </div>
         <div className="tripura-package-cards">
           <article className="tripura-overview-card tripura-overview-story">
-            <h3>Designed for the Silver Generation</h3>
+            <h3>Designed for All Travellers</h3>
             <p>
               A thoughtfully planned journey through Tripura’s temples, royal
               landmarks and cultural traditions. Travel at a comfortable pace
@@ -336,7 +374,7 @@ export default function TripuraLanding() {
       <section className="tripura-itinerary-section">
         <div className="tripura-itinerary-heading">
           <span className="tripura-section-pill">Explore Your Journey</span>
-          <h2>Tripura Tour Itineraries</h2>
+          <h2>Tripura Tour</h2>
           <p>Detailed day-by-day itinerary for your Tripura journey.</p>
         </div>
         <div className="tripura-itinerary-card">
@@ -344,11 +382,8 @@ export default function TripuraLanding() {
             <div>
               <span>6 DAYS / 5 NIGHTS</span>
               <h3>Tripura — Royal Heritage & Living Traditions</h3>
-              <p>Multiple departures till March 2027</p>
             </div>
-            <span className="tripura-senior-badge">
-              Senior-friendly journey
-            </span>
+            <span className="tripura-senior-badge">Curated for All</span>
           </header>
           <div className="tripura-day-grid">
             {itinerary.map((item) => (
@@ -444,44 +479,6 @@ export default function TripuraLanding() {
             </aside>
           </div>
         </section>
-      </section>
-
-      <section className="tripura-gallery-section">
-        <h2>Tripura Videos</h2>
-        <p className="tripura-videos-intro">
-          Tripura travel moments and destination highlights.
-        </p>
-        <div className="tripura-video-grid">
-          {tripuraVideos.map((video) => {
-            const videoId = getYouTubeVideoId(video.youtubeUrl);
-            return (
-              <article className="tripura-video-card" key={video.title}>
-                <div className="tripura-video-frame">
-                  {videoId ? (
-                    <iframe
-                      src={`https://www.youtube-nocookie.com/embed/${videoId}`}
-                      title={video.title}
-                      loading="lazy"
-                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                      referrerPolicy="strict-origin-when-cross-origin"
-                      allowFullScreen
-                    />
-                  ) : (
-                    <div className="tripura-video-placeholder">
-                      <span className="tripura-video-play" aria-hidden="true">
-                        ▶
-                      </span>
-                      <span>
-                        Add YouTube link in <code>tripuraVideos</code>
-                      </span>
-                    </div>
-                  )}
-                </div>
-                <h3>{video.title}</h3>
-              </article>
-            );
-          })}
-        </div>
       </section>
     </div>
   );
