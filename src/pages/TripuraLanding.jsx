@@ -86,14 +86,6 @@ const tripuraVideos = [
     title: "Tripura Testimonial",
     youtubeUrl: "https://youtube.com/shorts/Tle3BQwwAmI?feature=share",
   },
-  {
-    title: "Mizoram Testimonial",
-    youtubeUrl: "https://youtu.be/psXZLAPqVJk?si=s3Isbtss057CWFqg",
-  },
-  {
-    title: "Meghalaya Testimonial",
-    youtubeUrl: "https://youtu.be/XE0SbPakse4?si=MIbk1ao8petCmLbt",
-  },
 ];
 
 function getYouTubeVideoId(url = "") {
