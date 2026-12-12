@@ -179,7 +179,10 @@ function FeatureCard({ journey }) {
 
         <p>{journey.description}</p>
 
-        <TravelCardActions destination={journey.title} detailsPath={journey.detailsPath} />
+        <TravelCardActions
+          destination={journey.title}
+          detailsPath={journey.detailsPath}
+        />
       </div>
     </article>
   );
@@ -380,9 +383,9 @@ function TravelWithCare() {
       location: "INDIA • CULTURE & HERITAGE",
       category: "Culture",
       tag: "Culture & Heritage",
-      date: "Multiple departures till March 2027",
-      durations: ["4 Days / 3 Nights"],
-      price: "Price shared after understanding your needs",
+      date: "22nd - 27th January, 2027 ",
+      durations: ["5 Nights / 3 Days"],
+      price: "Rs. 23,999",
       description:
         "Discover Tripura's royal heritage, vibrant tribal traditions, ancient temples and the cultural stories of North East India.",
     },
@@ -1208,5 +1211,3 @@ function TravelWithCare() {
 }
 
 export default TravelWithCare;
-
-
